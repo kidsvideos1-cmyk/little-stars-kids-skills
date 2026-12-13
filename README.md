@@ -11,9 +11,8 @@ A creative writing skill for producing original children's songs, bedtime storie
 ```text
 little-stars-kids-skills/
 ├── README.md
-└── skills/
-    └── children-songs-stories-writer/
-        └── SKILL.md
+└── children-songs-stories-writer/
+    └── SKILL.md
 ```
 
 ## Follow Little Stars Kids
